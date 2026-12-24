@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Fluora",
+    "slug": "fluora",
+    "owner": "cheems2209s-team",
+    "extra": {
+      "eas": {
+        "projectId": "f45a8435-c322-4adb-9ac7-437b91df1f59"
+      }
+    },
+    "scheme": "fluora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fluora.mobile"
+    },
+    "android": {
+      "package": "com.fluora.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "./plugins/withDemoCleartext",
+      "expo-secure-store",
+      ["expo-audio", { "microphonePermission": "Allow Fluora to record speaking practice on your device." }],
+      ["expo-image-picker", { "cameraPermission": "Allow Fluora to take a photo for your support request.", "photosPermission": "Allow Fluora to attach a screenshot to your support request." }]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

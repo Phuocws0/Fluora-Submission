@@ -1,0 +1,20 @@
+# Local environment files; keep the shareable example file trackable.
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+artifacts/
+mobile/.expo/
+mobile/dist-check/
+mobile/android/
+mobile/ios/
+backend/src/generated/prisma/
+.superpowers/
+docs/superpowers/
+
+# Keep new QA notes and evidence local.
+/docs/qa/
